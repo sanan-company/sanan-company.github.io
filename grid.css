@@ -1,24 +1,11 @@
 :root,html[data-theme=dark] {
  --gutter:max(6vw,calc((100vw - 1380px)/2));
- --shadow:none; --blue:#368ad4;
 }
-:root {
- --bg:#f6f7f9;--surface:#fff;--surface-2:#e8edf2;--line:#ccd3dc;
- --ink:#0c1825;--muted:#455666;--accent:#865200;--accent-hover:#674004;
- --glow:#ffb82224;--header:#fffffff5;
-}
-html[data-theme=dark] {
- --bg:#09121c;--surface:#101e2c;--surface-2:#182939;--line:#293949;
- --ink:#fafbfe;--muted:#b4c2d1;--accent:#ffbf35;--accent-hover:#ffd26d;
- --on-accent:#0b1521;--glow:#ffbf3519;--header:#09121cf5;
-}
-header .official-logo {filter:brightness(0)}
-[data-theme=dark] header .official-logo {filter:brightness(0) invert(1)}
 header nav a {font-size:14px;color:var(--ink)}
 header .header-cta,.actions .button,.hero .photo-copy .button {
- background:#ffbf35;color:#071321;border:0;border-radius:5px;font-size:14px;font-weight:700
+ background:#9cbea6;color:#10243b;border:0;border-radius:5px;font-size:14px;font-weight:700
 }
-header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover {background:#ffda80}
+header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover {background:#b4ceb8}
 @media(min-width:1001px){
  header .header-cta {order:3}
  header nav {margin:auto;gap:clamp(18px,2.5vw,48px)}
@@ -30,12 +17,12 @@ header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover 
 .panorama {
  position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;
  min-height:clamp(610px,75svh,860px);padding:80px var(--gutter) 125px;
- background:#07131f;color:white;--accent:#ffbf35;--glow:#ffbf3529;
+ background:#0b1b2e;color:white;--accent:#9cbea6;--glow:#9cbea629;
 }
 .frames,.frames::after {position:absolute;inset:0}
 .frames {z-index:-1;overflow:hidden}
 .frames img {margin-left:auto;width:72%;height:100%;object-fit:cover;object-position:center 38%}
-.frames::after {content:'';background:linear-gradient(90deg,#07131f 28%,#07131fe0 40%,#07131f09 82%),linear-gradient(0deg,#07131fe8,transparent 40%)}
+.frames::after {content:'';background:linear-gradient(90deg,#0b1b2e 28%,#0b1b2ee0 40%,#0b1b2e09 82%),linear-gradient(0deg,#0b1b2ee8,transparent 40%)}
 .hero .hero-top {margin:0 0 28px}
 .hero-top .eyebrow,.hero .hero-place {font:600 11px/1.6 monospace;color:#fff;letter-spacing:.12em}
 .hero-top .eyebrow i {height:2px;width:36px;border-radius:0;box-shadow:none}
@@ -51,15 +38,15 @@ header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover 
 .actions a:hover,.viewer button:hover {background:#ffffff26}
 .viewer {position:absolute;right:var(--gutter);bottom:30px;gap:10px}
 .viewer span {margin-right:16px;font:14px monospace}
-.viewer i {width:76px;height:2px;background:linear-gradient(90deg,#ffbf35 33%,#ffffff55 33%)}
-.viewer button {background:#07131f59;border:1px solid #ffffff85;border-radius:50%;width:48px;height:48px;display:grid;place-items:center}
+.viewer i {width:76px;height:2px;background:linear-gradient(90deg,#9cbea6 33%,#ffffff55 33%)}
+.viewer button {background:#0b1b2e59;border:1px solid #ffffff85;border-radius:50%;width:48px;height:48px;display:grid;place-items:center}
 .viewer button:first-of-type {transform:rotate(180deg)}
 .hero .hero-bottom {order:1;margin:0;padding:0 var(--gutter);border:0;border-radius:0;border-bottom:1px solid var(--line)}
 .hero-bottom > p {padding-left:0;font-size:14px}
 .hero-bottom div span {font-size:13px}
 .hero .hero-photo {order:2;margin:60px auto 0;width:calc(100% - 2 * var(--gutter));height:400px;border:0;border-radius:6px}
-.hero-photo .image-shade {background:linear-gradient(90deg,#06111ef5,transparent),linear-gradient(0deg,#06111eb0,transparent)}
-.hero .photo-copy .eyebrow,.hero .photo-index {color:#ffbf35}
+.hero-photo .image-shade {background:linear-gradient(90deg,#0b1b2ef5,transparent),linear-gradient(0deg,#0b1b2eb0,transparent)}
+.hero .photo-copy .eyebrow,.hero .photo-index {color:#9cbea6}
 .section-label {font:600 12px/1.5 monospace;letter-spacing:.08em}
 .section-label span:first-child {border-left:3px solid var(--accent);padding-left:12px}
 .section :is(article,figure,video,.button,.capability,.insight-card,.earthing-guide,.insight-image,.project-building,.project-record,.contact-grid,.search) {border-radius:6px}
@@ -72,7 +59,7 @@ header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover 
  :root,html[data-theme=dark] {--gutter:5vw}
  .panorama {min-height:620px;padding-block:112px 110px}
  .frames img {width:100%;height:84%;object-position:60% 25%}
- .frames::after {background:linear-gradient(0deg,#07131f 16%,#07131fa6 78%,#07131f26),linear-gradient(90deg,#07131f80,transparent)}
+ .frames::after {background:linear-gradient(0deg,#0b1b2e 16%,#0b1b2ea6 78%,#0b1b2e26),linear-gradient(90deg,#0b1b2e80,transparent)}
  .panorama h1 {font-size:10.25vw}
  .hero .hero-intro p {font-size:16px}
  .hero .hero-place,.hero-top .eyebrow {font-size:9px}
@@ -88,9 +75,9 @@ header .header-cta:hover,.actions .button:hover,.hero .photo-copy .button:hover 
  .hero .hero-photo {margin-top:30px}
  header .header-cta {font-size:12px}
 }
-html[data-theme=dark] .brand .official-logo {filter:brightness(0) invert(1)}
+
 .hero-top .eyebrow,.hero .hero-place {max-width:none}
-.viewer i {background:linear-gradient(90deg,#ffbf35 var(--position),#ffffff55 var(--position))}
+.viewer i {background:linear-gradient(90deg,#9cbea6 var(--position),#ffffff55 var(--position))}
 @media(max-width:480px){
  .hero .hero-place {letter-spacing:.045em}
  .hero .hero-top {margin-bottom:22px}
@@ -101,3 +88,6 @@ html[data-theme=dark] .brand .official-logo {filter:brightness(0) invert(1)}
  .viewer i {width:10px}
  .actions a,.actions .button {padding:0 8px;font-size:11px}
 }
+
+header .header-cta {background:var(--accent);color:var(--on-accent)}
+header .header-cta:hover {background:var(--accent-hover)}
